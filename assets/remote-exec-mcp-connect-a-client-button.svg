@@ -1,13 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="344" height="40" viewBox="0 0 344 40" role="img" aria-label="Connect a Client: One Prompt">
+<svg xmlns="http://www.w3.org/2000/svg" width="384" height="40" viewBox="0 0 384 40" role="img" aria-label="Connect a Client: One Prompt">
 <title>Connect a Client: One Prompt</title>
-<clipPath id="connect-a-client-button-shape"><rect x="1" y="1" width="342" height="38" rx="7"/></clipPath>
+<clipPath id="connect-a-client-button-shape"><rect x="1" y="1" width="382" height="38" rx="7"/></clipPath>
 <g clip-path="url(#connect-a-client-button-shape)">
-<rect width="344" height="40" fill="#0D1117"/>
-<rect x="211" width="133" height="40" fill="#D7F23C"/>
+<rect width="384" height="40" fill="#0D1117"/>
+<rect x="231" width="153" height="40" fill="#D7F23C"/>
 </g>
-<rect x="1" y="1" width="342" height="38" rx="7" fill="none" stroke="#D7F23C" stroke-width="2"/>
-<path d="M15 14.5l5.5 5.5-5.5 5.5" fill="none" stroke="#D7F23C" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
-<rect x="23" y="24.3" width="8" height="2.4" rx="1.2" fill="#D7F23C"/>
-<text x="42" y="25" fill="#FFFFFF" font-family="Verdana, 'DejaVu Sans', sans-serif" font-size="13" font-weight="bold" letter-spacing="0.8">CONNECT A CLIENT</text>
-<text x="225" y="25" fill="#0D1117" font-family="Verdana, 'DejaVu Sans', sans-serif" font-size="13" font-weight="bold" letter-spacing="0.8">ONE PROMPT</text>
+<rect x="1" y="1" width="382" height="38" rx="7" fill="none" stroke="#D7F23C" stroke-width="2"/>
+<path d="M24.5 14.5l5.5 5.5-5.5 5.5" fill="none" stroke="#D7F23C" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="32.5" y="24.3" width="8" height="2.4" rx="1.2" fill="#D7F23C"/>
+<text x="51.5" y="25" fill="#FFFFFF" font-family="Verdana, 'DejaVu Sans', sans-serif" font-size="13" font-weight="bold" letter-spacing="0.8">CONNECT A CLIENT</text>
+<text x="307.5" y="25" fill="#0D1117" text-anchor="middle" font-family="Verdana, 'DejaVu Sans', sans-serif" font-size="13" font-weight="bold" letter-spacing="0.8">ONE PROMPT</text>
 </svg>

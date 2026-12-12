@@ -2,7 +2,7 @@
   <img src="assets/remote-exec-mcp-social-preview-2560x1280.png" alt="Remote-Exec-MCP: Let AI Agents run commands on your machine. Parallel, Guarded, Zero Dependencies. Made with love by Adam Natad." width="100%" />
 </p>
 
-<h1 align="center">Remote-Exec-MCP<br />Remote Execution MCP Server for AI Agents</h1>
+<h1 align="center">Remote-Exec-MCP<br /><sub>Remote Execution MCP Server for AI Agents</sub></h1>
 
 <p align="center">
   Remote-Exec-MCP is a Free, Open-Source, Zero-Dependency MCP Server that lets AI Agents run Shell Commands in Parallel, manage Background Jobs, and launch Desktop Apps on your Windows, macOS, or Linux machine over Streamable HTTP, Stdio, or CLI, built entirely on the Python 3.11+ Standard Library.
