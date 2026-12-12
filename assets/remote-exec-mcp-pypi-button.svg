@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="384" height="40" viewBox="0 0 384 40" role="img" aria-label="PyPI: pip install remote-exec-mcp">
+<title>PyPI: pip install remote-exec-mcp</title>
+<clipPath id="pypi-button-shape"><rect x="1" y="1" width="382" height="38" rx="7"/></clipPath>
+<g clip-path="url(#pypi-button-shape)">
+<rect width="384" height="40" fill="#0D1117"/>
+<rect x="95" width="289" height="40" fill="#3775A9"/>
+</g>
+<rect x="1" y="1" width="382" height="38" rx="7" fill="none" stroke="#3775A9" stroke-width="2"/>
+<g fill="none" stroke="#FFD43B" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">
+<path d="M23 11.5l8 4v9l-8 4-8-4v-9z"/>
+<path d="M15 15.5l8 4 8-4M23 19.5v9"/>
+</g>
+<text x="42" y="25" fill="#FFFFFF" font-family="Verdana, 'DejaVu Sans', sans-serif" font-size="13" font-weight="bold" letter-spacing="0.8">PYPI</text>
+<text x="109" y="25" fill="#FFFFFF" font-family="Verdana, 'DejaVu Sans', sans-serif" font-size="13" font-weight="bold" letter-spacing="0.8">PIP INSTALL REMOTE-EXEC-MCP</text>
+</svg>

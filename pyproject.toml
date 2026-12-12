@@ -1,0 +1,79 @@
+[build-system]
+requires = ["hatchling>=1.27", "hatch-fancy-pypi-readme>=24.1"]
+build-backend = "hatchling.build"
+
+[project]
+name = "remote-exec-mcp"
+dynamic = ["version", "readme"]
+description = "Free, open-source, zero-dependency MCP server that lets AI Agents run shell commands in parallel, manage background jobs, and launch apps on Windows, macOS, and Linux."
+requires-python = ">=3.11"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Adam Natad" }]
+keywords = [
+  "mcp",
+  "mcp-server",
+  "model-context-protocol",
+  "ai-agents",
+  "antigravity",
+  "remote-execution",
+  "shell",
+  "cli",
+  "zero-dependencies",
+]
+classifiers = [
+  "Development Status :: 5 - Production/Stable",
+  "Environment :: Console",
+  "Intended Audience :: Developers",
+  "Operating System :: MacOS",
+  "Operating System :: Microsoft :: Windows",
+  "Operating System :: POSIX :: Linux",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3 :: Only",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Programming Language :: Python :: 3.14",
+  "Topic :: Software Development :: Build Tools",
+  "Topic :: System :: Shells",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/AdamNatad/Remote-Exec-MCP"
+Source = "https://github.com/AdamNatad/Remote-Exec-MCP"
+Issues = "https://github.com/AdamNatad/Remote-Exec-MCP/issues"
+
+[project.scripts]
+remote-exec-mcp = "remote_exec_mcp.server:main"
+
+[tool.hatch.version]
+path = "remote_exec_mcp/__init__.py"
+
+[tool.hatch.build.targets.wheel]
+packages = ["remote_exec_mcp"]
+
+[tool.hatch.build.targets.sdist]
+only-include = ["remote_exec_mcp", "server.py", "test_remote_exec_mcp.py", "README.md", "LICENSE", "pyproject.toml"]
+
+[tool.hatch.metadata.hooks.fancy-pypi-readme]
+content-type = "text/markdown"
+
+[[tool.hatch.metadata.hooks.fancy-pypi-readme.fragments]]
+path = "README.md"
+
+[[tool.hatch.metadata.hooks.fancy-pypi-readme.substitutions]]
+pattern = '(src|href)="assets/'
+replacement = '\1="https://raw.githubusercontent.com/AdamNatad/Remote-Exec-MCP/main/assets/'
+
+[[tool.hatch.metadata.hooks.fancy-pypi-readme.substitutions]]
+pattern = 'href="LICENSE"'
+replacement = 'href="https://github.com/AdamNatad/Remote-Exec-MCP/blob/main/LICENSE"'
+
+[[tool.hatch.metadata.hooks.fancy-pypi-readme.substitutions]]
+pattern = '(href="|\]\()#'
+replacement = '\1https://github.com/AdamNatad/Remote-Exec-MCP#'
+
+[[tool.hatch.metadata.hooks.fancy-pypi-readme.substitutions]]
+pattern = '> \[!TIP\]\n'
+replacement = ''
