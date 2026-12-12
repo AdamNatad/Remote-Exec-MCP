@@ -10,6 +10,7 @@
 
 <p align="center">
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-22C55E.svg" alt="License: MIT" /></a>
+  <a href="https://pypi.org/project/remote-exec-mcp/"><img src="https://img.shields.io/pypi/v/remote-exec-mcp.svg?label=pypi&amp;logo=pypi&amp;logoColor=white&amp;color=8B5CF6" alt="PyPI version" /></a>
   <img src="https://img.shields.io/badge/python-3.11%2B-3776AB.svg?logo=python&amp;logoColor=white" alt="Python 3.11+" />
   <img src="https://img.shields.io/badge/dependencies-zero-F97316.svg" alt="Dependencies: zero" />
   <a href="https://github.com/AdamNatad/Remote-Exec-MCP/actions/workflows/tests.yml"><img src="https://img.shields.io/github/actions/workflow/status/AdamNatad/Remote-Exec-MCP/tests.yml?branch=main&amp;label=tests&amp;logo=githubactions&amp;logoColor=white" alt="Tests on Windows, macOS and Linux" /></a>
