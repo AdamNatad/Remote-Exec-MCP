@@ -12,11 +12,12 @@
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-22C55E.svg" alt="License: MIT" /></a>
   <img src="https://img.shields.io/badge/python-3.11%2B-3776AB.svg?logo=python&amp;logoColor=white" alt="Python 3.11+" />
   <img src="https://img.shields.io/badge/dependencies-zero-F97316.svg" alt="Dependencies: zero" />
-  <a href="#tools-reference"><img src="https://img.shields.io/badge/tools-12-8B5CF6.svg" alt="Tools: 12" /></a>
+  <a href="https://github.com/AdamNatad/Remote-Exec-MCP/actions/workflows/tests.yml"><img src="https://img.shields.io/github/actions/workflow/status/AdamNatad/Remote-Exec-MCP/tests.yml?branch=main&amp;label=tests&amp;logo=githubactions&amp;logoColor=white" alt="Tests on Windows, macOS and Linux" /></a>
   <br />
   <img src="https://img.shields.io/badge/MCP-Streamable%20HTTP%20%7C%20stdio%20%7C%20CLI-EC4899.svg?logo=modelcontextprotocol&amp;logoColor=white" alt="MCP: Streamable HTTP, stdio and CLI" />
   <img src="https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-0EA5E9.svg" alt="Platforms: Windows, macOS and Linux" />
   <img src="https://img.shields.io/badge/works%20with-Antigravity-14B8A6.svg" alt="Works with Antigravity" />
+  <br />
   <a href="https://x.com/AdamNatad"><img src="https://img.shields.io/badge/%40AdamNatad-000000.svg?logo=x&amp;logoColor=white" alt="Adam Natad on X: @AdamNatad" /></a>
 </p>
 
